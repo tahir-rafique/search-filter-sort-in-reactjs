@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "countryName": "Pakistan",
+    "capital": "Islamabad",
+    "population": 225199937,
+    "interestingFact": "Pakistan is home to one of the highest mountain peaks in the world, K2."
+  },
+  {
+    "id": 2,
+    "countryName": "Nepal",
+    "capital": "Kathmandu",
+    "population": 29136808,
+    "interestingFact": "Nepal is the only country that doesn't have a rectangular flag."
+  },
+  {
+    "id": 3,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1366400000,
+    "interestingFact": "India is home to the world's largest democracy."
+  },
+  {
+    "id": 4,
+    "countryName": "Bangladesh",
+    "capital": "Dhaka",
+    "population": 163046161,
+    "interestingFact": "Bangladesh has one of the largest river systems in the world, with the Ganges and Brahmaputra rivers."
+  },
+  {
+    "id": 5,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 67407241,
+    "interestingFact": "The Eiffel Tower in Paris was once the tallest man-made structure in the world."
+  },
+  {
+    "id": 6,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125960000,
+    "interestingFact": "Mount Fuji is an active stratovolcano, the highest in Japan."
+  },
+  {
+    "id": 7,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 38008005,
+    "interestingFact": "Canada has the longest coastline of any country in the world."
+  },
+  {
+    "id": 8,
+    "countryName": "Brazil",
+    "capital": "Brasilia",
+    "population": 211049527,
+    "interestingFact": "The Amazon Rainforest is the largest tropical rainforest in the world."
+  },
+  {
+    "id": 9,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 25687041,
+    "interestingFact": "Australia is both a country and a continent."
+  },
+  {
+    "id": 10,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 83019200,
+    "interestingFact": "The Autobahn in Germany is famous for having sections with no speed limits."
+  },
+  {
+    "id": 11,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1366400000,
+    "interestingFact": "India is home to the world's largest democracy."
+  },
+  {
+    "id": 12,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": 331883986,
+    "interestingFact": "The U.S. has the world's largest economy by nominal GDP."
+  },
+  {
+    "id": 13,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": 145912025,
+    "interestingFact": "Russia is the largest country by land area in the world."
+  },
+  {
+    "id": 14,
+    "countryName": "Mexico",
+    "capital": "Mexico City",
+    "population": 126190788,
+    "interestingFact": "Mexico City is built on a lake, which contributes to the sinking of the city."
+  },
+  {
+    "id": 15,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": 60262770,
+    "interestingFact": "The Colosseum in Rome was used for gladiator contests and public spectacles."
+  },
+  {
+    "id": 16,
+    "countryName": "South Korea",
+    "capital": "Seoul",
+    "population": 51329899,
+    "interestingFact": "South Korea has one of the fastest internet speeds in the world."
+  },
+  {
+    "id": 17,
+    "countryName": "United Kingdom",
+    "capital": "London",
+    "population": 67886011,
+    "interestingFact": "The UK is known for its royal family and historic landmarks like the Tower of London."
+  },
+  {
+    "id": 18,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 102334404,
+    "interestingFact": "The Great Pyramids of Giza are one of the Seven Wonders of the Ancient World."
+  },
+  {
+    "id": 19,
+    "countryName": "Spain",
+    "capital": "Madrid",
+    "population": 46719142,
+    "interestingFact": "Spain is famous for its historic architecture, such as the Sagrada Familia."
+  }
+]
